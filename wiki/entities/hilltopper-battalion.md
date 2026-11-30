@@ -1,7 +1,7 @@
 ---
 title: Hilltopper Battalion
 created: 2026-09-08
-updated: 2026-11-23
+updated: 2026-11-30
 type: entity
 tags: [battalion, cadets]
 sources:
@@ -49,6 +49,12 @@ sources:
   - raw/social/2026-11-18-kilo-company-aft-ig.md
   - raw/social/2026-11-17-whiskey-company-aft-ig.md
   - raw/social/2026-11-16-norwegian-foot-march-ig.md
+  - raw/social/2026-11-24-wertzler-army-values-ig.md
+  - raw/social/2026-11-25-fall-ftx-land-nav-ig.md
+  - raw/social/2026-11-26-fall-ftx-night-land-nav-ig.md
+  - raw/social/2026-11-27-thanksgiving-ig.md
+  - raw/social/2026-11-29-ruck-allegedly-ig.md
+  - raw/social/2026-11-28-ruck-allegedly-fb.md
 confidence: high
 contested: false
 canonical_for: cadet unit name
@@ -82,11 +88,15 @@ Cadet quotes on the department homepage (May 2024 commissions) treat the battali
 - **LLAB at WKU Agriculture farm** (IG ~November 7, 2026): “using the @wku_agriculture farm at LLAB”; “FTX gets closer” (caption wording only). No named cadets. Media not inspected. Pack: [[wku-rotc-social-2026-11-09]].
 - **Almost FTX tensions reel** (IG ~November 5, 2026; FB cross-post): pack caption “Almost FTX and tensions are high.” Facebook caption not independently captured — do not reconstruct. Scout media: 20-sec reel; on-screen text “My favorite NCO yelled at me today.” (not inspected). No named cadets. Pack: [[wku-rotc-social-2026-11-09]].
 - **Pool session at Preston Center** (FB ~November 12, 2026): **no caption.** Location tag “at Preston Center” only. Do not invent what the training was. Scout media: indoor pool photos/videos (not inspected); one photo has “Almost FTX” text (Scout-reported image text, not a caption). No named cadets. Pack: [[wku-rotc-social-2026-11-16]].
-- **Fall FTX start — Black Hawk** (IG+FB ~November 22, 2026): “meet Brigadier General Wertzler and fly in a black hawk. It was a great start to our Fall FTX.” **black hawk** lowercase as posted. **Brigadier General Wertzler** as captioned only — no entity page; no title/unit beyond “Brigadier General.” Pack heading “collab @kyarmyguard” is Scout framing, **not caption**, **not a KB fact**. Pack: [[wku-rotc-social-2026-11-23]].
+- **Fall FTX start — Black Hawk** (IG+FB ~November 22, 2026): “meet Brigadier General Wertzler and fly in a black hawk. It was a great start to our Fall FTX.” **black hawk** lowercase as posted. **Brigadier General Wertzler** as captioned only — no entity page; this caption has no title/unit beyond “Brigadier General.” Pack heading “collab @kyarmyguard” is Scout framing, **not caption**, **not a KB fact**. Later ~Nov 24 caption (separate post): [[wku-rotc-social-2026-11-30]]. Pack: [[wku-rotc-social-2026-11-23]].
+- **Meeting Brigadier General Wertzler / Army Values** (IG ~November 24, 2026): caption’s claim that Wertzler “serves as the Deputy Adjutant General for the Kentucky National Guard” — **attributed to this post**, nothing beyond it. Distinct from the ~Nov 22 Black Hawk caption. Army Values as posted: Loyalty, Duty, Respect, Selfless Service, Honor, Integrity, and Personal Courage. Named cadets **Cadet Mains**, **Cadet Najjar**, and **Cadet Martin** only — no first names, no entity pages. **Cadet Najjar** is the same caption name form as the October COTM post; do not invent a bio. Pack: [[wku-rotc-social-2026-11-30]].
+- **Fall FTX land nav** (IG ~November 25, 2026): land nav “this weekend during our Fall FTX.” “No GPS, no Google Maps, just a compass, map, and some questionable confidence.” No named cadets. Do not invent FTX location, calendar dates, or course details. Pack: [[wku-rotc-social-2026-11-30]].
+- **Fall FTX night land nav** (IG ~November 26, 2026): “night land nav at out Fall FTX.” Spelling **Hilltppper** and **at out** as posted. No named cadets. Do not invent FTX location, calendar dates, or course details. Pack: [[wku-rotc-social-2026-11-30]].
 - **FTX confidence course** (IG ~November 21, 2026): “WKU Hilltppper Battalion takes on the confidence course…” Spelling **Hilltppper** as posted. “fall FTX” as posted. No named cadets. Pack: [[wku-rotc-social-2026-11-23]].
 - **Kilo Company AFT** (IG ~November 18, 2026): “Kilo Company completes the AFT today.” **AFT** as captioned — do not expand or add standards. No named cadets. Pack: [[wku-rotc-social-2026-11-23]].
 - **Whiskey Company AFT** (IG ~November 17, 2026): “Whiskey Company completed their AFT this morning.” **AFT** as captioned — do not expand or add standards. Distinct from the Oct 21 Whiskey **CFT**. No named cadets. Pack: [[wku-rotc-social-2026-11-23]].
 - **Norwegian Foot March** (IG ~November 16, 2026): hosted by `@thewabashbattalion` at the University of Southern Indiana. Caption-order times: Cadet Jimenez 3:16, Cadet Orr 3:36, Cadet Uebel 3:55, Cadet Gross 4:12, Cadet Fisher 4:12, Cadet Sargeant 4:30, Cadet Hamilton 4:10. Name forms and times as posted; no entity pages. Pack: [[wku-rotc-social-2026-11-23]].
+- **Ruck reel** (IG ~November 29, 2026; FB ~November 28 3:20 PM): IG caption “A walk in the park… allegedly / Embrace the suck.” Facebook caption truncated; permalink not captured (page URL only) — do not reconstruct. Low-value / notable only. No named cadets. Pack: [[wku-rotc-social-2026-11-30]].
 
 ## Cadet of the Month (social-proof)
 
@@ -102,7 +112,8 @@ Cadet quotes on the department homepage (May 2024 commissions) treat the battali
 - **Nursing cadet voice** (IG ~September 24, 2026): “Nursing school: evidence-based practice. ROTC: rub some dirt in it.” / “WKU ROTC Nursing cadets.” No named cadets. Lifestyle copy only. See [[army-nurse-corps]].
 - **Happy Halloween reel** (IG ~October 31, 2026; FB ~October 31): “Happy Halloween from the WKU Hilltopper Battalion! 👻” Thin caption. FB caption truncated at “See more” (visible start matches IG; do not reconstruct). Scout: 195 reactions on FB; video not watched. No named cadets. Pack: [[wku-rotc-social-2026-11-02]].
 - **WKU Homecoming Parade** (FB ~November 13, 2026): “WKU Homecoming Parade “Big Red’s World Tour”” Hashtag `#boldwarrierbrigade` as posted. Scout media: photos and short parade clips (not inspected). Companion video has **no caption**. No named cadets. Pack: [[wku-rotc-social-2026-11-16]].
+- **Thanksgiving** (IG ~November 27, 2026): “Thankful for the WKU Hilltppper Battalion…” Spelling **Hilltppper** and **future hold** as posted. Media unseen; caption only. No named cadets. Pack: [[wku-rotc-social-2026-11-30]].
 
 ## Source notes
 
-Social captions are recruiting/lifestyle proof, not catalog or contract language. Facebook Yates wrap has no exact permalink (page URL only). Wilkinson, Harlow, Orr, Nishimwe, Critser, Najjar, Soumare, Jimenez, Uebel, Gross, Fisher, Sargeant, Hamilton, and Brigadier General Wertzler cadet-card/person bios were not ingested (cancelled / name-only). Caption name forms only; no entity pages. Company names Whiskey / Kilo / Uniform only as captioned. **AFT** is caption wording only — do not expand. Kentucky Army National Guard collab is Scout framing, not caption. Oct 2026 Facebook Almost FTX caption, the Oct 22 FB 6-mile-ruck album caption, and the Nov 5 FB Almost FTX tensions reel caption were not captured line-for-line — do not reconstruct. Sep–Nov 2026 Social Scout packs: [[wku-rotc-facebook-social-2026-09]], [[wku-rotc-social-2026-09-21]], [[wku-rotc-social-2026-09-28]], [[wku-rotc-social-2026-10-05]], [[wku-rotc-social-2026-10-12]], [[wku-rotc-social-2026-10-19]], [[wku-rotc-social-2026-10-26]], [[wku-rotc-social-2026-11-02]], [[wku-rotc-social-2026-11-09]], [[wku-rotc-social-2026-11-16]], [[wku-rotc-social-2026-11-23]]. IG not verifiable in the Nov 9–16 window (login wall; not a confirmed zero). FB in the Nov 16–23 window: newest post only (login wall).
+Social captions are recruiting/lifestyle proof, not catalog or contract language. Facebook Yates wrap has no exact permalink (page URL only). Wilkinson, Harlow, Orr, Nishimwe, Critser, Najjar, Soumare, Jimenez, Uebel, Gross, Fisher, Sargeant, Hamilton, Mains, Martin, and Brigadier General Wertzler cadet-card/person bios were not ingested (cancelled / name-only). Caption name forms only; no entity pages. Company names Whiskey / Kilo / Uniform only as captioned. **AFT** is caption wording only — do not expand. Kentucky Army National Guard collab is Scout framing, not caption. The ~Nov 24 caption’s claim that Wertzler “serves as the Deputy Adjutant General for the Kentucky National Guard” is **that post’s wording**, not independently verified and not backfilled onto the ~Nov 22 Black Hawk caption. Oct 2026 Facebook Almost FTX caption, the Oct 22 FB 6-mile-ruck album caption, the Nov 5 FB Almost FTX tensions reel caption, and the ~Nov 28 FB ruck reel caption were not captured line-for-line — do not reconstruct. Sep–Nov 2026 Social Scout packs: [[wku-rotc-facebook-social-2026-09]], [[wku-rotc-social-2026-09-21]], [[wku-rotc-social-2026-09-28]], [[wku-rotc-social-2026-10-05]], [[wku-rotc-social-2026-10-12]], [[wku-rotc-social-2026-10-19]], [[wku-rotc-social-2026-10-26]], [[wku-rotc-social-2026-11-02]], [[wku-rotc-social-2026-11-09]], [[wku-rotc-social-2026-11-16]], [[wku-rotc-social-2026-11-23]], [[wku-rotc-social-2026-11-30]]. IG not verifiable in the Nov 9–16 window (login wall; not a confirmed zero). FB in the Nov 16–23 window: newest post only (login wall). Nov 23–30 window: IG grid/FB feed hit login walls; week **may be incomplete**.

@@ -1,7 +1,7 @@
 ---
 title: Source — WKU ROTC social 2026-11-23
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-11-30
 type: source-summary
 tags: [source, social, instagram, facebook]
 sources:
@@ -20,7 +20,7 @@ canonical_for: ""
 
 Battalion Instagram (`@wkuarmyrotc`) and Facebook (`WKUROTC`) posts from the 2026-11-16 → 2026-11-23 Social Scout window. Captions in `raw/social/` are verbatim from the pack. Use for social-proof and named caption facts only. Media not inspected.
 
-Prior window: [[wku-rotc-social-2026-11-16]].
+Prior window: [[wku-rotc-social-2026-11-16]]. Later window (Wertzler Army Values, Fall FTX land nav / night land nav, Thanksgiving, ruck reel): [[wku-rotc-social-2026-11-30]].
 
 **Scout access caveat:** Facebook: only the newest post visible; rest behind login wall (**not a confirmed zero**).
 
@@ -28,7 +28,7 @@ Prior window: [[wku-rotc-social-2026-11-16]].
 
 ## Fall FTX start — Black Hawk / Brigadier General Wertzler (IG+FB ~2026-11-22)
 
-Caption: “WKU Hilltopper Battalion had the opportunity to meet Brigadier General Wertzler and fly in a black hawk. It was a great start to our Fall FTX” **black hawk** lowercase as posted. Name form **Brigadier General Wertzler** only — no entity page; no title/unit beyond “Brigadier General.” Pack listed one caption block for IG+FB. Scout media: multi-clip video (not inspected). Lifestyle proof for [[hilltopper-battalion]].
+Caption: “WKU Hilltopper Battalion had the opportunity to meet Brigadier General Wertzler and fly in a black hawk. It was a great start to our Fall FTX” **black hawk** lowercase as posted. Name form **Brigadier General Wertzler** only — no entity page; **this caption** has no title/unit beyond “Brigadier General.” Later IG (~Nov 24) caption claims Deputy Adjutant General for the Kentucky National Guard — attributed to that post only; see [[wku-rotc-social-2026-11-30]]. Pack listed one caption block for IG+FB. Scout media: multi-clip video (not inspected). Lifestyle proof for [[hilltopper-battalion]].
 
 ## FTX confidence course (IG ~2026-11-21)
 
