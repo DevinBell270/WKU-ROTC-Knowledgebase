@@ -1,7 +1,7 @@
 ---
 title: Source — WKU ROTC social 2026-11-30
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-07
 type: source-summary
 tags: [source, social, instagram, facebook]
 sources:
@@ -20,7 +20,7 @@ canonical_for: ""
 
 Battalion Instagram (`@wkuarmyrotc`) posts from the 2026-11-23 → 2026-11-30 Social Scout window (one Facebook reel noted without permalink). Captions in `raw/social/` are verbatim **only** where Scout captured a full caption. Use for social-proof and named caption facts only. Instagram dates are estimated from relative post ages (~). Media not inspected (Thanksgiving media unseen). Scout “Why” framing is not a KB fact.
 
-Prior window: [[wku-rotc-social-2026-11-23]].
+Prior window: [[wku-rotc-social-2026-11-23]]. Later window (2026 Branch Night, MSIV four-years reel): [[wku-rotc-social-2026-12-07]].
 
 **Scout access caveat:** IG grid and FB feed hit login walls; the week **may be incomplete** (not a confirmed full capture).
 

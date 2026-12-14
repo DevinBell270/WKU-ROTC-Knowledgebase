@@ -1,7 +1,7 @@
 ---
 title: Wiki index
 created: 2026-09-08
-updated: 2026-11-30
+updated: 2026-12-07
 type: overview
 tags: [index]
 sources: []
@@ -23,7 +23,7 @@ Read this first. Then open the linked pages. Authority rules live in `AGENTS.md`
 ## Entities
 
 - [[department-of-military-science-and-leadership]] — CEBS department that hosts ROTC
-- [[hilltopper-battalion]] — cadet unit; Yates run, Ranger Team, lab/FTX (Fall FTX Black Hawk + land nav / night land nav + confidence course), CFT/AFT (caption-only), Norwegian Foot March at USI (name-only times), ruck/CST, survival skills, LLAB at Ag farm, Homecoming Parade, Preston Center pool, Halloween PT, October Cadets of the Month, Big Red, Color Guard, game-day volunteers, nursing voice, Parents Weekend tailgate, Thanksgiving caption
+- [[hilltopper-battalion]] — cadet unit; Yates run, Ranger Team, lab/FTX (Fall FTX Black Hawk + land nav / night land nav + confidence course), CFT/AFT (caption-only), Norwegian Foot March at USI (name-only times), ruck/CST, survival skills, LLAB at Ag farm, Homecoming Parade, Preston Center pool, Halloween PT, October Cadets of the Month, Big Red, Color Guard, game-day volunteers, nursing voice, Parents Weekend tailgate, Thanksgiving caption; 2026 Branch Night (no branches named), MSIV four-years reel (caption: commissioning spring 2027)
 - [[eric-d-yates]] — 1LT Eric D. Yates; KIA 2010; 16th annual memorial run 2026-09-19 (caption facts)
 - [[ltc-david-schnaak]] — current PMS and chair (**canonical**)
 - [[ltc-anthony-struzik]] — superseded catalog chair listing
@@ -79,6 +79,7 @@ Read this first. Then open the linked pages. Authority rules live in `AGENTS.md`
 - [[wku-rotc-social-2026-11-16]] — Nov 9–16 2026 FB pack (Homecoming Parade, Preston Center pool; IG not verifiable)
 - [[wku-rotc-social-2026-11-23]] — Nov 16–23 2026 IG/FB pack (Fall FTX Black Hawk + confidence course, Kilo/Whiskey AFT, Norwegian Foot March)
 - [[wku-rotc-social-2026-11-30]] — Nov 23–30 2026 IG/FB pack (Wertzler Army Values caption-claim DAG, Fall FTX land nav / night land nav, Thanksgiving, ruck reel; week may be incomplete)
+- [[wku-rotc-social-2026-12-07]] — Nov 30–Dec 7 2026 IG/FB pack (2026 Branch Night, MSIV four-years reel; FB captions truncated; IG grid login-walled)
 
 ## Filed queries
 
